@@ -10,8 +10,6 @@ www.nytimes.com##.css-1hs03y9
 www.nytimes.com###gateway-content
 www.nytimes.com##.css-ly5zey
 
-https://twitchy.com/wp-content/plugins/TH-subscriptions/dist/js/piano-subscription.min.js
-
 ! 2022-08-21 https://www.facebook.com
 www.facebook.com###jsc_c_24 > span > .alzwoclg.i85zmo3j
 www.facebook.com###jsc_c_28 > span > .alzwoclg.i85zmo3j
