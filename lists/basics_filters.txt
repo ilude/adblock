@@ -13,8 +13,7 @@ www.nytimes.com###gateway-content
 www.nytimes.com##.css-ly5zey
 
 ! 2022-08-21 https://www.facebook.com
-www.facebook.com###jsc_c_24 > span > .alzwoclg.i85zmo3j
-www.facebook.com###jsc_c_28 > span > .alzwoclg.i85zmo3j
+www.facebook.com##:is(#jsc_c_24, #jsc_c_28) > span > .alzwoclg.i85zmo3j
 www.facebook.com##.q46jt4gp > div > span > div
 ! 2022-12-04 https://www.facebook.com
 www.facebook.com##.xurb0ha.xwib8y2.x1sxyh0.x1y1aw1k.x8du52y.x1164lod.x1yc453h.x1i64zmx.xat24cr.x1emribx.xdj266r.xjb2p0i.x1ypdohk.x1o6z2jb.x1i1ezom.x1otrzb0.xhk9q7s.xav7gou.xaqea5y.x1b1mbwd.x6umtig.x78zum5 > .xeuugli.xs83m0k.x1iyjqo2.x1r8uery.xamitd3
