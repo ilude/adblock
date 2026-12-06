@@ -11,6 +11,11 @@
 ! 2026-12-06 https://twitchy.com
 twitchy.com##.thm-piano-mop-premium:style(display: block !important;)
 
+! Nov 29, 2026 https://www.nytimes.com
+www.nytimes.com##.css-1hs03y9
+www.nytimes.com###gateway-content
+www.nytimes.com##.css-ly5zey
+
 ! 2023-08-05 https://buy.tinypass.com
 ||i.piano.io^$image
 
